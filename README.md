@@ -112,7 +112,7 @@ Candidates that fail the liveness filter are not discarded: they still receive t
 
 ## Requirements
 
-- **Python 3.10+**
+- **Python 3.14+**
 - Python packages from `requirements.txt` (`dnstwist`, `dnspython`, `beautifulsoup4`, `llama_cpp_python`, `pillow`, …).
 - A **GGUF language model** for the NLP check. The default path is:
   `model/Qwen2.5-1.5B-Instruct-Q3_K_L.gguf`
@@ -125,8 +125,8 @@ Candidates that fail the liveness filter are not discarded: they still receive t
 ## Installation
 
 ```bash
-git clone https://github.com/<your-user>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/acolmiztly/Homograph-Guard.git
+cd Homograph-Guard
 
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
